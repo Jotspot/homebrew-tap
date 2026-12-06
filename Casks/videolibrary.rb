@@ -1,6 +1,6 @@
 cask "videolibrary" do
-  version "26.11.4"
-  sha256 "fc8ce1f756275a1d870fb90828cbd9bb11c54f575c18e9a5b38d1e8ef4d60577"
+  version "26.12.1"
+  sha256 "37e5d231452ba0b3b5f73d7f43b360555adba47b78377fb02e588185168c53b5"
 
   url "https://github.com/Jotspot/VideoLibrary/releases/download/v#{version}/VideoLibrary.zip"
   name "VideoLibrary"
